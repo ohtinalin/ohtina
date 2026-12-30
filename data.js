@@ -323,11 +323,11 @@ These three pieces were created through an ongoing process of experimentation, e
   /* 作品七：2026 春之清華藝術節 奇形藝售 市集 */
 
 {
-  id:"Quarky-Art-Bazaar",
+  id:"Quirky-Art-Bazaar",
   cat:"cloth",
   icon:"IMG_9186.JPG",
 
-  title:{zh:"2026 春之清華藝術節 奇形藝售市集", en:"2026 Quarky Art Bazaar NTHU"},
+  title:{zh:"2026 春之清華藝術節 奇形藝售市集", en:"2026 Quirky Art Bazaar NTHU"},
 
   partners:[
     {logo:"IMG_2217.jpeg"
@@ -356,7 +356,7 @@ These three pieces were created through an ongoing process of experimentation, e
 `以鮮豔的布塊拼接製作束口袋、杯墊、袖珍面紙套等實用拼布小物，並結合艾草、芳香萬壽菊等天然香草植物，製作具有防蚊用途的香草球。希望在春天的開始，透過色彩與天然植物帶來煥然一新的感受。<br><br>
 2026 年 5 月於清華大學「奇形藝售」藝術市集展售。`,
 `This collection features practical patchwork items, including drawstring bags, coasters, and miniature tissue holders, made by combining brightly colored fabric pieces. It also incorporates natural herbs, such as mugwort and aromatic marigolds, to create herbal sachets designed to help repel mosquitoes. Through the combination of vibrant colors and natural plants, I hope to bring a refreshing sense of renewal at the beginning of spring.<br><br>
-The collection was exhibited and sold at the "Quarky Art Bazaar" of the 2026 Spring NTHU Arts Festival in May 2026.`]
+The collection was exhibited and sold at the "Quirky Art Bazaar" of the 2026 Spring NTHU Arts Festival in May 2026.`]
   ],
 
   links:[]
