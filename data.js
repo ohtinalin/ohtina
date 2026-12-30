@@ -327,10 +327,13 @@ These three pieces were created through an ongoing process of experimentation, e
   cat:"cloth",
   icon:"IMG_9186.JPG",
 
-  title:{zh:"2026 春之清華藝術節 奇形藝售市集", en:"2026 Quirky Art Bazaar NTHU"},
+  title:{zh:"2026 春之清華藝術節 奇形藝售市集", en:"2026 Quirky Art Bazaar"},
 
   partners:[
-    {logo:"sIMG_3364 2.jpeg"
+    {
+      zh:"國立清華大學",
+      en:"NTHU",
+      logo:"IMG_2217.jpeg"
     }
   ],
 
