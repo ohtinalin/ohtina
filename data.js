@@ -2,7 +2,7 @@
 const NAME_IMG = "ohtina.png";          // 左上角名字 logo
 const SORT_BG  = "";   // 分類頁背景
 const NAME   = {zh:"林昱辰", en:"Tina Lin"};
-const SLOGAN = {zh:"一個勇於嘗試的樂觀女孩", en:"An optimistic girl who dares to try"};
+const SLOGAN = {zh:"一個勇於嘗試的樂觀女孩", en:"A Girl of Wonder."};
 const SPEED = 8;        // 游動速度
 const MAGNET = 0.35;    // 磁鐵吸引力 0–1
 
