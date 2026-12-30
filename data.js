@@ -331,7 +331,7 @@ These three pieces were created through an ongoing process of experimentation, e
 {
   id:"Quirky-Art-Bazaar",
   cat:"cloth",
-  icon:"IMG_9186.JPG",
+  icon:"sIMG_3364 2.jpeg",
 
   title:{zh:"2026 春之清華藝術節 奇形藝售市集", en:"2026 Quirky Art Bazaar"},
 
