@@ -269,6 +269,58 @@ These three pieces were created through an ongoing process of experimentation, e
   links:[]
 },
 
-  
+/* 作品六：Banana Handicraft 香蕉手作 */
+
+{
+  id:"Banana-Handicraft",
+  cat:"cloth",
+  icon:"IMG_1891 2.JPG",
+
+  title:{zh:"香蕉手作", en:"Banana Handicraft"},
+
+  partners:[
+    {
+      logo:"外框標準字_大_工作區域 1.png"
+    }
+  ],
+
+  photos:[
+    "ssIMG_1660 2.JPG",
+    "IMG_1899 2.JPG",
+     "ssIMG_1647 2.JPG",
+     "IMG_1891 2.JPG",
+     "IMG_1913 2.JPG",
+  ],
+
+  process:[
+    "fIMG_4868.jpg",
+    "ssIMG_1918 2.JPG",
+  ],
+
+  info:[
+    ["類型","Type","創意市集","Artisan Market"],
+    ["使用媒材","Media","布料、繡線、塑膠珠、彩沙、金絲","Fabric, embroidery thread, plastic beads, colored sand, and metallic thread"],
+    ["創作年代","Date","07, 2024","07, 2024"],
+    ["設計理念","Concept",
+`以富有想像力的動物作為主題，運用鮮豔的色彩，讓立體畫布呈現童趣。再加入立體、閃亮的珠子，吸引觀者目光。整體以手工刺繡技法完成，並於 2024 年 8 月在天母創意市集售出。`,
+`Featuring imaginative animals as its central theme, this work uses vibrant colors to create a playful, childlike atmosphere on a dimensional canvas. Three-dimensional, shimmering beads are added to attract the viewer's attention. The entire piece is handcrafted using embroidery techniques and was sold at a creative market in Tianmu in August 2024.`]
+  ],
+
+  links:[
+    {
+      zh:"Instagram_ Banana Handicraft",
+      en:"Instagram_ Banana Handicraft",
+      url:"https://www.instagram.com/banana_handicraft/"
+    },
+  ]
+  links:[
+    {
+      zh:"Facebook_ Banana Handicraft",
+      en:"Facebook_ Banana Handicraft",
+      url:"https://www.facebook.com/p/BananaHandicraft-61560350430184/"
+    },
+  ]
+},
+
 
 ];
