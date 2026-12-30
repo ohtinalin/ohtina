@@ -197,6 +197,43 @@ These three pieces were created through an ongoing process of experimentation, e
   ],
 
   links:[]
+  /* 作品四：暖心連連 桌巾拼布 */
+
+{
+  id:"暖心連連 桌巾拼布",
+  cat:"cloth",
+  icon:"IMG_4176.JPG",
+
+  title:{zh:"暖心連連 桌巾拼布", en:"Warm, Warm Patchwork"},
+
+  partners:[],
+
+  photos:[
+    "IMG_4176.JPG",
+    "sIMG_4156.jpeg",
+    "IMG_4240.JPG",
+  ],
+
+  process:[
+    "IMG_3065 2.JPG",
+    "IMG_3464 2.JPG",
+     "IMG_3099 2.JPG",
+     "sIMG_4167.jpeg",
+  ],
+
+  info:[
+    ["作品尺寸","Size","150* 30 cm","150* 30 cm"],
+    ["使用媒材","Media","布料、縫線","Fabric and sewing thread"],
+    ["創作年代","Date","12, 2025","12, 2025"],
+    ["設計理念","Concept",
+`此為持續完成的桌巾創作，以縫紉機車縫製作，運用不同材質的布料進行拼布。從參考書籍、繪製草圖、量測尺寸到打版、選擇布料，希望藉由此創作能帶給使用者溫暖、鄉村風的氣氛。<br><br>`,
+``This ongoing table runner project is made using a sewing machine and patchwork techniques, combining fabrics of different textures and materials. From researching reference books and sketching initial ideas to measuring, pattern drafting, and selecting fabrics, each step contributes to the making process. Through this work, I hope to bring warmth and a cozy, rustic atmosphere to the user's everyday space.
+`]
+  ],
+
+  links:[]
+},
+
 },
 
   
