@@ -161,6 +161,43 @@ Using yarn as the background, the work explores the interplay of light and shado
 
     links:[]
   },
+/* 作品三：大樹穿梭0 */
+
+{
+  id:"大樹穿梭k",
+  cat:"cloth",
+  icon:"sIMG_2249.jpeg",
+
+  title:{zh:"大樹穿梭", en:"Threads Climbing Trees"},
+
+  partners:[],
+
+  photos:[
+    "sIMG_8763.jpeg",
+    "sIMG_2248.jpeg",
+    "sIMG_8864.jpeg",
+  ],
+
+  process:[
+    "sIMG_2250.jpeg",
+    "sIMG_2253.jpeg",
+    "sIMG_2249.jpeg",
+  ],
+
+  info:[
+    ["作品尺寸","Size","28* 17 cm、43* 38 cm、16* 16 cm","28* 17 cm, 43* 38 cm, 16* 16 cm"],
+    ["使用媒材","Media","線材、樹枝、珠子","Thread, branches, beads"],
+    ["創作年代","Date","05, 2026","05, 2026"],
+    ["作品數量","Quantity","3 件","3 pieces"],
+    ["設計理念","Concept",
+`  此系列作品以活潑的纖維色彩搭配樹枝、果實等天然乾燥材料編織而成。希望藉由不規則的色塊、隨機的珠子、辮子與大自然所造之物相結合。<br><br>
+此三件作品是在編織過程中不斷實驗相異的組合而成。<br><br>`,
+`This series of works combines vibrant fiber colors with natural dried materials, such as branches and fruits, through weaving. By bringing together irregular blocks of color, randomly arranged beads, braids, and elements shaped by nature, the works explore the interaction between handmade textures and the natural world.<br><br>
+These three pieces were created through an ongoing process of experimentation, exploring different combinations of materials and weaving techniques.`]
+  ],
+
+  links:[]
+},
 
   
 
