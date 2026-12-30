@@ -40,7 +40,7 @@ const WORKS = [
       "sIMG_0989.jpeg",
       "sIMG_0918.jpeg",
       "sIMG_0921.jpeg",
-      "sIMG_9047 copy.jpeg",
+      "sIMG_9047 copy .jpeg",
       "sIMG_1237.jpeg",
       "sIMG_1234.jpeg",
       "sIMG_1227.jpeg",
