@@ -19,7 +19,7 @@ const CATS = {
 /* ==================== 作品資料 ==================== */
 const WORKS = [
   {
-    id:"tongchuang", cat:"cloth", icon:"",
+    id:"tongchuang", cat:"cloth", icon:"sIMG_1394.jpeg",
     title:{zh:"童窗", en:"Window of Childhood"},
 
     partners:[
@@ -80,7 +80,7 @@ Weaving New Life Into an Indigenous Village`,
     ]
   },
   {
-    id:"布", cat:"cloth", icon:"",
+    id:"布", cat:"cloth", icon:"sIMG_7527.jpeg",
     title:{zh:"自畫像 : 我，叛逆未了", en:"Self-Portrait: Still Rebellious"},
 
     partners:[],
