@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tina Lin</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Sans+TC:wght@400;900&display=swap">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<div id="bg"></div>
+<canvas id="paint"></canvas>
+<button id="name"></button>
+<div id="slogan"></div>
+<button id="lang"></button>
+<main id="home">
+  <div id="scroll"></div>
+  <div id="items"></div>
+  <div id="label" hidden></div>
+  <div id="cats"></div>
+</main>
+<main id="work" hidden></main>
+<nav id="dock"></nav>
+
+<script>
+/* 出錯時在畫面上顯示原因 */
+addEventListener("error", function(e){
+  var el = e.target, text = "";
+  if (el && el.tagName === "SCRIPT") text = "載入失敗：" + el.src;
+  else if (e.message) text = e.message + "（" + (e.filename||"").split("/").pop() + " 第 " + e.lineno + " 行）";
+  if (!text || (location.protocol === "file:" && text.indexOf("img-list") > -1)) return;
+  var b = document.createElement("p");
+  b.textContent = text;
+  b.style.cssText = "position:relative;z-index:99;margin:70px 10px;padding:8px;border:2px solid #c00;color:#c00;background:#fff;word-break:break-all";
+  document.body.appendChild(b);
+}, true);
+</script>
+<script src="img-list.js?v=2"></script>
+<script src="data.js?v=2"></script>
+<script src="common.js?v=2"></script>
+<script src="work.js?v=2"></script>
+<script src="main.js?v=2"></script>
+</body>
+</html>
