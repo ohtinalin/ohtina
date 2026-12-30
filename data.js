@@ -197,6 +197,7 @@ These three pieces were created through an ongoing process of experimentation, e
   ],
 
   links:[]
+},
   /* 作品四：暖心連連 桌巾拼布 */
 
 {
