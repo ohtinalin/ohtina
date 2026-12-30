@@ -1,6 +1,6 @@
 /* ==================== 平常只需要改這個檔案 ==================== */
 const NAME_IMG = "ohtina.png";          // 左上角名字 logo
-const SORT_BG  = "background.jpg";   // 分類頁背景
+const SORT_BG  = "";   // 分類頁背景
 const NAME   = {zh:"林昱辰", en:"Tina Lin"};
 const SLOGAN = {zh:"一個勇於嘗試的樂觀女孩", en:"An optimistic girl who dares to try"};
 const SPEED = 8;        // 游動速度
