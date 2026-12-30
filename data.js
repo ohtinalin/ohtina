@@ -30,11 +30,16 @@ const WORKS = [
       en:"Window of Childhood"
     },
 
-    partners:[
+      partners:[
       {
         zh:"臺東縣射馬干青年文化發展協會",
         en:"Taitung County Kasavakan Youth Cultural Development Association",
-        logo:"建和鹿寮logo 2.png","instructables-logo.png",
+        logo:"建和鹿寮logo 2.png"
+      },
+      {
+        zh:"",
+        en:"",
+        logo:"instructables-logo.png"
       }
     ],
 
