@@ -361,6 +361,56 @@ The collection was exhibited and sold at the "Quirky Art Bazaar" of the 2026 Spr
 
   links:[]
 },
+/* 作品八：Eco-friendly Red Bean Foot Warmer */
+
+{
+  id:"Eco-friendly-Red-Bean",
+  cat:"cloth",
+  icon:"ss主視覺-01 2 2.jpg",
+
+  title:{zh:"中文作品名稱", en:"English Title"},
+
+  partners:[
+    {
+      zh:"合作單位中文名稱",
+      en:"Partner Name",
+      logo:"合作單位logo.png"
+    }
+  ],
+
+  photos:[
+    "ss主視覺-01 2 2.jpg",
+    "作品照片2.jpeg",
+  ],
+
+  process:[
+    "過程照片1.jpeg",
+    "過程照片2.jpeg",
+  ],
+
+  info:[
+    ["類型","Type","00","00"],
+    ["作品尺寸","Size","00 cm","00 cm"],
+    ["使用媒材","Media","00","00"],
+    ["創作年代","Date","00, 2026","00, 2026"],
+    ["作品數量","Quantity","00 件","00 pieces"],
+    ["設計理念","Concept",
+`第一段中文內容。<br><br>
+第二段中文內容。<br><br>
+第三段中文內容。`,
+`First paragraph in English.<br><br>
+Second paragraph in English.<br><br>
+Third paragraph in English.`]
+  ],
+
+  links:[
+    {
+      zh:"中文連結名稱",
+      en:"English Link Name",
+      url:"https://example.com"
+    },
+  ]
+},
 
 
 ];
