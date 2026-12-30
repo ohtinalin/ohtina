@@ -227,13 +227,45 @@ These three pieces were created through an ongoing process of experimentation, e
     ["創作年代","Date","12, 2025","12, 2025"],
     ["設計理念","Concept",
 `此為持續完成的桌巾創作，以縫紉機車縫製作，運用不同材質的布料進行拼布。從參考書籍、繪製草圖、量測尺寸到打版、選擇布料，希望藉由此創作能帶給使用者溫暖、鄉村風的氣氛。<br><br>`,
-``This ongoing table runner project is made using a sewing machine and patchwork techniques, combining fabrics of different textures and materials. From researching reference books and sketching initial ideas to measuring, pattern drafting, and selecting fabrics, each step contributes to the making process. Through this work, I hope to bring warmth and a cozy, rustic atmosphere to the user's everyday space.
+`This ongoing table runner project is made using a sewing machine and patchwork techniques, combining fabrics of different textures and materials. From researching reference books and sketching initial ideas to measuring, pattern drafting, and selecting fabrics, each step contributes to the making process. Through this work, I hope to bring warmth and a cozy, rustic atmosphere to the user's everyday space.
 `]
   ],
 
   links:[]
 },
 
+/* 作品五：If you want something, Go get it! */
+
+{
+  id:"If you want something, Go get it!",
+  cat:"cloth",
+  icon:"IMG_3227 2 2.jpg",
+
+  title:{zh:"If you want something, Go get it!", en:"If you want something, Go get it!"},
+
+  partners:[],
+
+  photos:[
+    "IMG_3227 2 2.jpg",
+    "IMG_2830 2.JPG",
+     "IMG_3230 2.jpg",
+  ],
+
+  process:[
+    "IMG_1388 2.JPG",
+    "IMG_1369 2.JPG",
+  ],
+
+  info:[
+    ["作品尺寸","Size","50* 50 cm","50* 50 cm"],
+    ["使用媒材","Media","布料、珠子、繡線","Fabric, beads, and embroidery thread"],
+    ["創作年代","Date","10, 2025","10, 2025"],
+    ["設計理念","Concept",
+`此作品以手縫與機縫方式製作，將充滿動力的元素呈現在九宮格之中。以「貼布繡」縫製圖樣，再透過「輪廓繡」及色彩鮮豔的珠子裝飾，表現突破既有框架、重新出發的意象。`,
+`This work is created through a combination of hand and machine sewing, filling a nine-square grid with energetic and motivating elements. The patterns are made using appliqué embroidery, then embellished with outline stitching and brightly colored beads. Through these techniques, the work expresses the idea of breaking through existing boundaries and setting off on a new journey.`]
+  ],
+
+  links:[]
 },
 
   
