@@ -114,12 +114,12 @@ Weaving New Life Into an Indigenous Village`,
 
   /* 作品二：自畫像 */
   {
-    id:"selfportrait",
+    id:"self-portrait",
     cat:"cloth",
     icon:"sIMG_7527.jpeg",
 
     title:{
-      zh:"Self-Portrait",
+      zh:"自畫像 : 我，叛逆未了",
       en:"Self-Portrait: Still Rebellious"
     },
 
