@@ -21,7 +21,7 @@ const WORKS = [
 
   /* 作品一：童窗 */
   {
-    id:"tongchuang",
+    id:"Window-of-Childhood",
     cat:"cloth",
     icon:"sIMG_1394.jpeg",
 
@@ -119,7 +119,7 @@ Weaving New Life Into an Indigenous Village`,
     icon:"sIMG_7527.jpeg",
 
     title:{
-      zh:"自畫像：我，叛逆未了",
+      zh:"Self-Portrait",
       en:"Self-Portrait: Still Rebellious"
     },
 
@@ -164,7 +164,7 @@ Using yarn as the background, the work explores the interplay of light and shado
 /* 作品三：大樹穿梭0 */
 
 {
-  id:"大樹穿梭k",
+  id:"Threads-Climbing-Trees",
   cat:"cloth",
   icon:"sIMG_2249.jpeg",
 
@@ -201,7 +201,7 @@ These three pieces were created through an ongoing process of experimentation, e
   /* 作品四：暖心連連 桌巾拼布 */
 
 {
-  id:"暖心連連 桌巾拼布",
+  id:"Warm-Patchwork",
   cat:"cloth",
   icon:"IMG_4176.JPG",
 
@@ -238,7 +238,7 @@ These three pieces were created through an ongoing process of experimentation, e
 /* 作品五：If you want something, Go get it! */
 
 {
-  id:"If you want something, Go get it!",
+  id:"If-you-want-something",
   cat:"cloth",
   icon:"IMG_3227 2 2.jpg",
 
