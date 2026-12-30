@@ -305,22 +305,19 @@ These three pieces were created through an ongoing process of experimentation, e
 `以富有想像力的動物作為主題，運用鮮豔的色彩，讓立體畫布呈現童趣。再加入立體、閃亮的珠子，吸引觀者目光。整體以手工刺繡技法完成，並於 2024 年 8 月在天母創意市集售出。`,
 `Featuring imaginative animals as its central theme, this work uses vibrant colors to create a playful, childlike atmosphere on a dimensional canvas. Three-dimensional, shimmering beads are added to attract the viewer's attention. The entire piece is handcrafted using embroidery techniques and was sold at a creative market in Tianmu in August 2024.`]
   ],
-
+  
   links:[
-    {
-      zh:"Instagram_ Banana Handicraft",
-      en:"Instagram_ Banana Handicraft",
-      url:"https://www.instagram.com/banana_handicraft/"
-    },
-  ]
-  links:[
-    {
-      zh:"Facebook_ Banana Handicraft",
-      en:"Facebook_ Banana Handicraft",
+      {
+        zh:`Instagram_ 香蕉手作`,
+        en:`Instagram_ Banana Handicraft`,
+        url:"https://www.instagram.com/banana_handicraft/"
+      },
+      {
+        zh:"Facebook_ 香蕉手作",
+        en:"Facebook_ Banana Handicraft",
       url:"https://www.facebook.com/p/BananaHandicraft-61560350430184/"
-    },
-  ]
-},
-
+      }
+    ]
+  },
 
 ];
