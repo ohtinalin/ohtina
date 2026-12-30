@@ -330,22 +330,22 @@ These three pieces were created through an ongoing process of experimentation, e
   title:{zh:"2026 春之清華藝術節 奇形藝售市集", en:"2026 Quirky Art Bazaar NTHU"},
 
   partners:[
-    {logo:"IMG_2217.jpeg"
+    {logo:"sIMG_3364 2.jpeg"
     }
   ],
 
   photos:[
-    "IMG_3364 2.jpg",
-    "IMG_2101 2.jpg",
-      "IMG_9186.JPG",
-     "IMG_9212.JPG",
+    "sIMG_3364 2.jpeg",
+    "sIMG_2101 2.jpeg",
+      "sIMG_9186.jpeg",
+     "sIMG_9212.jpeg",
   ],
 
   process:[
-    "IMG_1171 2.jpg",
-    "IMG_3328 2.JPG",
-    "IMG_3374 2.JPG",
-    "IMG_9190.JPG",
+    "sIMG_1171 2.jpeg",
+    "sIMG_3328 2.jpeg",
+    "sIMG_3374 2.jpeg",
+    "sIMG_9190.jpeg",
 
   ],
 
