@@ -284,7 +284,8 @@ These three pieces were created through an ongoing process of experimentation, e
   title:{zh:"香蕉手作", en:"Banana Handicraft"},
 
   partners:[
-    {
+    {zh:"",
+        en:"",
       logo:"外框標準字_大_工作區域 1.png"
     }
   ],
