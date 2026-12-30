@@ -1,3 +1,4 @@
+
 :root{--pink:rgb(231,41,138);--font:"Archivo Black","Noto Sans TC",sans-serif;--title:clamp(32px,7vw,80px);--veil:1}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#fff;color:#111;font:16px/1.7 "Noto Sans TC",sans-serif}
@@ -20,7 +21,7 @@ button:hover,button:focus-visible,button[aria-pressed=true]{color:var(--pink)}
 #label{position:fixed;left:0;top:0;z-index:5;pointer-events:none;width:max-content;max-width:90vw}
 #label b{display:block;font:900 var(--title)/1.05 var(--font)}
 #label span{color:var(--pink);font-weight:900}
- #cats button{position:fixed;z-index:4;top:90px;font-weight:900;font-size:clamp(11px,1.6vw,17px);line-height:1.3}
+#cats button{position:fixed;z-index:4;top:90px;font-weight:900;font-size:clamp(11px,1.6vw,17px);line-height:1.3}
 #side{font-weight:900;color:var(--pink);margin-bottom:8px}
 #dock{position:fixed;z-index:6;left:0;right:0;bottom:0;height:1cm;background:var(--pink);cursor:pointer}
 #fan,.quick{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px}
@@ -62,11 +63,48 @@ body.work.scrolled #lang{top:2px;font-size:18px}
 #slogan{position:fixed;z-index:0;left:16px;top:84px;width:92vw;color:var(--pink);font:900 13vw/1.2 var(--font);pointer-events:none;opacity:0;scale:.15;transform-origin:left top;transition:opacity .4s,scale 0s .4s,left 0s .4s,top 0s .4s}
 #slogan.show{opacity:.2;scale:1;left:4vw;top:24vh;transition:opacity .4s,scale 1.6s,left 1.6s,top 1.6s}
 body.work #slogan{display:none}
+
 /* 分類文字大寫 */
 #cats button,#fan button{text-transform:uppercase}
-/* 合作單位 logo 大小 */
-.head{flex-wrap:wrap}
-.head img{max-height:150px;max-width:min(280px,70vw);margin:4px}
+
+/* 標題右側合作單位 Logo */
+.head{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  flex-wrap:nowrap;
+}
+
+.head h1{
+  flex:1;
+  min-width:0;
+}
+
+.partner-logos{
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  gap:12px;
+  flex-shrink:0;
+}
+
+.partner-logos img{
+  width:auto;
+  height:auto;
+  max-width:120px;
+  max-height:70px;
+  object-fit:contain;
+}
+
+/* 手機版 */
+@media(max-width:600px){
+  .head{gap:10px}
+  .partner-logos img{
+    max-width:75px;
+    max-height:50px;
+  }
+}
 
 /* 分類：只有文字，沒有按鈕效果；字體和大標題相同 */
 #cats button,#fan button,.quick button{appearance:none;-webkit-appearance:none;background:none;border:0;box-shadow:none;outline:0;border-radius:0;padding:0;font-family:var(--font);font-weight:900;scale:1;transition:color .2s;-webkit-tap-highlight-color:transparent}
