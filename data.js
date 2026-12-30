@@ -72,7 +72,10 @@ Weaving New Life Into an Indigenous Village`,
       en:`Instructables Competition page
 Backyard Contest
 Weaving New Life Into an Indigenous Village`,
-      url:"https://www.instructables.com/Weaving-New-Life-Into-an-Indigenous-Village/"}
+      url:"https://www.instructables.com/Weaving-New-Life-Into-an-Indigenous-Village/"},
+      {zh:`作品成果影片`,
+      en:`Project Video`,
+      url:"https://www.youtube.com/watch?v=yvD9Uz37Uhs"}
     ]
   },
 
