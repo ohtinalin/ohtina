@@ -34,7 +34,7 @@ const WORKS = [
       {
         zh:"臺東縣射馬干青年文化發展協會",
         en:"Taitung County Kasavakan Youth Cultural Development Association",
-        logo:"建和鹿寮logo 2.png"
+        logo:"建和鹿寮logo 2.png","instructables-logo.png",
       }
     ],
 
@@ -368,46 +368,49 @@ The collection was exhibited and sold at the "Quirky Art Bazaar" of the 2026 Spr
   cat:"cloth",
   icon:"ss主視覺-01 2 2.jpg",
 
-  title:{zh:"中文作品名稱", en:"English Title"},
+  title:{zh:"Eco-friendly Red Bean Foot Warmer", en:"Eco-friendly Red Bean Foot Warmer"},
 
   partners:[
     {
-      zh:"合作單位中文名稱",
-      en:"Partner Name",
-      logo:"合作單位logo.png"
+      zh:"美國AutoDesk Instructables/ Stay Warm Contest/ 2nd Prise",
+      en:"Instructables Stay Warm Contest/ 2nd Prise",
+      logo:"instructables-logo.png"
     }
   ],
 
   photos:[
     "ss主視覺-01 2 2.jpg",
-    "作品照片2.jpeg",
+    "sssIMG_5889.jpg",
+     "sss9.5.jpg",
+     "sss9.1.jpg",
   ],
 
   process:[
-    "過程照片1.jpeg",
-    "過程照片2.jpeg",
+    "sss6.1.jpg",
+    "sss7.7.jpg",
+      "sss5.12.jpg",
   ],
 
   info:[
-    ["類型","Type","00","00"],
-    ["作品尺寸","Size","00 cm","00 cm"],
-    ["使用媒材","Media","00","00"],
-    ["創作年代","Date","00, 2026","00, 2026"],
-    ["作品數量","Quantity","00 件","00 pieces"],
+    ["作品尺寸","Size","30* 39 cm","30* 39 cm"],
+    ["使用媒材","Media","廢棄布料、緞帶、棉花、紅豆","Recycled fabric, ribbons, cotton, and red beans"],
+    ["創作年代","Date","03, 2025","03, 2025"],
     ["設計理念","Concept",
-`第一段中文內容。<br><br>
-第二段中文內容。<br><br>
-第三段中文內容。`,
-`First paragraph in English.<br><br>
-Second paragraph in English.<br><br>
-Third paragraph in English.`]
+`此作品以不再穿著的 T-shirt 與襪子作為創作媒材，搭配可重複加熱使用的紅豆，縫製成可微波加熱的暖腳工具。<br><br>
+創作靈感來自生活中的煩惱：冬天時雙腳容易冰冷，而市面上常見的一次性暖暖包，使用後便會被丟棄，也可能對環境造成負擔。因此，我嘗試利用天然豆類蓄熱，結合棉花增加保暖效果，讓作品能夠重複使用，延長材料的生命。<br><br>
+只需將紅豆裝入襪子中，經適當加熱後即可使用。溫熱的紅豆也散發自然的豆香，讓日常保暖多了一份溫暖與環保的可能。`,
+`This work transforms unwanted T-shirts and socks into a reusable foot warmer, incorporating red beans that can be reheated and used repeatedly.
+
+The idea came from an everyday problem: cold feet during winter. Many disposable heat packs are designed for single use, creating unnecessary waste and placing an additional burden on the environment. As an alternative, I experimented with natural beans as a heat-retaining material, combined with cotton for insulation. This approach gives discarded fabrics a new purpose while encouraging reuse and extending the life of everyday materials.<br><br>
+
+By filling a sock with red beans and heating it appropriately, it can be used as a reusable foot warmer. The natural aroma of warm red beans adds a comforting sensory experience to this practical, sustainable creation.`]
   ],
 
   links:[
     {
-      zh:"中文連結名稱",
-      en:"English Link Name",
-      url:"https://example.com"
+      zh:`投稿 Instructables 網站/ Stay Warm Contest`,
+        en:`Instructables Competition page/ Stay Warm Contest`,
+        url:"https://www.instructables.com/Eco-friendly-Red-Bean-Foot-Warmer/"
     },
   ]
 },
