@@ -81,15 +81,15 @@ const WORKS = [
 
       ["設計理念","Concept",
 
-`此系列作品以建和部落的哈古木雕、藤編及卑南族的十字繡作為發想；並以紅、綠、黃，搭配黑色作為主色調。
+`此系列作品以建和部落的哈古木雕、藤編及卑南族的十字繡作為發想；並以紅、綠、黃，搭配黑色作為主色調。<br><br>
 
-紅、綠、黃，如同初次拿起畫筆的童年，用最簡單的顏色，找出最真誠的畫面！以一去一回的編織方式，不斷增加和變化的方塊，隨機的大色塊圖樣搭配木雕原有的造型，再現新世代對文化與傳統工藝的嘗試。
+紅、綠、黃，如同初次拿起畫筆的童年，用最簡單的顏色，找出最真誠的畫面！以一去一回的編織方式，不斷增加和變化的方塊，隨機的大色塊圖樣搭配木雕原有的造型，再現新世代對文化與傳統工藝的嘗試。<br><br>
 
 希望藉由此編織作品能修補因時間而消失的牆面裝飾。相信藉由小小的創作，能帶給部落一點新的活力。`,
 
-`This series of works draws inspiration from the Hagu wood carvings and rattan weaving of Jianhe Tribe, as well as the cross-stitch embroidery of the Puyuma people. Red, green, and yellow, complemented by black, serve as the main color palette.
+`This series of works draws inspiration from the Hagu wood carvings and rattan weaving of Jianhe Tribe, as well as the cross-stitch embroidery of the Puyuma people. Red, green, and yellow, complemented by black, serve as the main color palette.<br><br>
 
-Red, green, and yellow evoke the childhood experience of picking up a paintbrush for the first time, using the simplest colors to create the most sincere expressions. Through a repetitive over-and-under weaving technique, squares are continuously added and transformed. Randomly arranged blocks of color are combined with the original forms of the wood carvings, presenting a new generation's exploration of culture and traditional craftsmanship.
+Red, green, and yellow evoke the childhood experience of picking up a paintbrush for the first time, using the simplest colors to create the most sincere expressions. Through a repetitive over-and-under weaving technique, squares are continuously added and transformed. Randomly arranged blocks of color are combined with the original forms of the wood carvings, presenting a new generation's exploration of culture and traditional craftsmanship.<br><br>
 
 Through this woven artwork, I hope to restore the wall decorations that have gradually disappeared over time. I believe that even a small creative contribution can bring a little new energy and vitality to the tribe.`]
     ],
@@ -150,16 +150,18 @@ Weaving New Life Into an Indigenous Village`,
 
       ["設計理念","Concept",
 
-`人的一生究竟有多長呢？我不禁看著鏡子中的自己問：我是誰？每塊布都代表一位重要的人，而每一段線又代表著一則或長或短的故事。
+`人的一生究竟有多長呢？我不禁看著鏡子中的自己問：我是誰？每塊布都代表一位重要的人，而每一段線又代表著一則或長或短的故事。<br><br>
 
 使用毛線作為背景，呈現光影的照射，拼縫數片圓形碎布而成。越縫才越發現自己將永遠摸不著自我，以可接續創作的線頭表現十九歲叛逆的我。`,
 
-`How long is a person's life, really? Looking at my reflection in the mirror, I cannot help but ask myself: Who am I? Each piece of fabric represents someone important to me, while every strand of thread tells a story, whether long or short.
+`How long is a person's life, really? Looking at my reflection in the mirror, I cannot help but ask myself: Who am I? Each piece of fabric represents someone important to me, while every strand of thread tells a story, whether long or short.<br><br>
 
 Using yarn as the background, the work explores the interplay of light and shadow. Several circular pieces of fabric scraps are stitched together. The more I sew, the more I realize that I may never fully grasp who I am. The loose, unfinished ends of thread, ready to be continued, embody my rebellious nineteen-year-old self.`]
     ],
 
     links:[]
   },
+
+  
 
 ];
