@@ -110,3 +110,7 @@ body.work #slogan{display:none}
 #cats button,#fan button,.quick button{appearance:none;-webkit-appearance:none;background:none;border:0;box-shadow:none;outline:0;border-radius:0;padding:0;font-family:var(--font);font-weight:900;scale:1;transition:color .2s;-webkit-tap-highlight-color:transparent}
 #fan button:hover{scale:1}
 #cats button:focus-visible,#fan button:focus-visible,.quick button:focus-visible{text-decoration:underline}
+
+/* 右上角語言切換：只有文字 */
+#lang{appearance:none;-webkit-appearance:none;background:none;border:0;border-radius:0;box-shadow:none;outline:0;padding:0;font-family:var(--font);-webkit-tap-highlight-color:transparent}
+#lang:focus-visible{text-decoration:underline}
