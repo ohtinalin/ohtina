@@ -25,7 +25,7 @@ const WORKS = [
     id:"tongchuang", cat:"cloth",
     icon:"",                       // 例："tongchuang.png"
     title:{zh:"童窗", en:"Window of Childhood"},
-    partners:[ {zh:"臺東縣射馬干青年文化發展協會", en:"Taitung County Kasavakan Youth Cultural Development Association", logo:""} ],
+    partners:[ {zh:"臺東縣射馬干青年文化發展協會", en:"Taitung County Kasavakan Youth Cultural Development Association", logo:"建和鹿寮logo 2.png"} ],
     // 作品照
     photos:[
   "sIMG_1394.jpeg",
