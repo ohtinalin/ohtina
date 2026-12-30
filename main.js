@@ -109,8 +109,11 @@ function frame(now){
   p += ((sorted ? 1 : 0) - p) * Math.min(1, dt*2.5);
   if (!page) document.documentElement.style.setProperty("--veil", 1 - .4*Math.min(1, Math.max(0, (q-.65)/.35)));
   const base = Math.max(40, Math.min(150, Math.sqrt(W*(H-180)*.28/items.length)));
-  const keys = Object.keys(CATS), colW = (W-16)/keys.length;
-  const count = {}; items.forEach(o=>count[o.w.cat] = (count[o.w.cat]||0)+1);
+  /* 分類頁：每一直行最多 4 個，超過就排到旁邊 */
+  const keys = Object.keys(CATS), count = {}; items.forEach(o=>count[o.w.cat] = (count[o.w.cat]||0)+1);
+  const lanes = keys.map(k=>Math.max(1, Math.ceil((count[k]||0)/4)));
+  const unit = (W-16)/lanes.reduce((a,b)=>a+b, 0);
+  const start = lanes.map((_,i)=>8 + unit*lanes.slice(0,i).reduce((a,b)=>a+b, 0));
   const seen = {};
 
   /* 讓小圖互相推開，不重疊（重複幾次，擠在一起時也能分開） */
@@ -161,11 +164,11 @@ function frame(now){
 
     /* 分類頁：每類一直欄 */
     const col = keys.indexOf(o.w.cat), n = seen[o.w.cat] = (seen[o.w.cat] ?? -1) + 1;
-    const rowH = (H-200)/count[o.w.cat];
-    const small = Math.max(28, Math.min(colW-12, rowH-8, 130));
+    const small = Math.max(24, Math.min(unit-8, (H-230)/4-10, 130));
     const s = free + (small-free)*p;
     const fx = o.x+o.ox, fy = o.y+o.oy;
-    const x = fx + (8+col*colW+(colW-small)/2 - fx)*p, y = fy + (150+n*Math.min(rowH,small+20) - fy)*p;
+    const x = fx + (start[col] + Math.floor(n/4)*unit + (unit-small)/2 - fx)*p;
+    const y = fy + (160 + (n%4)*(small+14) - fy)*p;
     o.el.style.setProperty("--s", s+"px");
     o.el.style.transform = `translate(${x}px,${y}px)`;
     const near = Math.max(0, 1 - Math.hypot(mx-(x+s/2), my-(y+s/2))/(s/2+160));
@@ -176,7 +179,7 @@ function frame(now){
     }
   });
   document.querySelectorAll("#cats button").forEach((b,i)=>{
-    b.style.left = (8+i*colW)+"px"; b.style.width = colW+"px"; b.style.opacity = p; b.style.visibility = p > .5 ? "visible" : "hidden";
+    b.style.left = start[i]+"px"; b.style.width = lanes[i]*unit+"px"; b.style.opacity = p; b.style.visibility = p > .5 ? "visible" : "hidden";
   });
   brush(now);
   requestAnimationFrame(frame);
