@@ -50,9 +50,10 @@ const WORKS = [
       ["類型","Type","卑南族部落 藝術駐村","Art residency in a Pinuyumayan community"],
       ["作品尺寸","Size","48×61 cm、51×108 cm","48×61 cm, 51×108 cm"],
       ["使用媒材","Media","古木窗、環保打包帶、緞帶、銅釘","Old wooden window, recycled strapping, ribbon, copper nails"],
-      ["創作年代","Date","2026/08","August 2026"],
+      ["創作年代","Date","08, 2026","08, 2026"],
       ["作品數量","Quantity","7 件","7 pieces"],
-      ["設計理念","Concept",
+      ["設計理念","Concept",  
+       
 `此系列作品以建和部落的哈古木雕、藤編及卑南族的十字繡作為發想；並以紅、綠、黃，搭配黑色作為主色調。
 
 紅、綠、黃，如同初次拿起畫筆的童年，用最簡單的顏色，找出最真誠的畫面！以一去一回的編織方式，不斷增加和變化的方塊，隨機的大色塊圖樣搭配木雕原有的造型，再現新世代對文化與傳統工藝的嘗試。
@@ -78,13 +79,37 @@ Weaving New Life Into an Indigenous Village`,
       url:"https://www.youtube.com/watch?v=yvD9Uz37Uhs"}
     ]
   },
+  {
+    id:"布", cat:"cloth", icon:"",
+    title:{zh:"自畫像 : 我，叛逆未了", en:"Self-Portrait: Still Rebellious"},
 
-  /* 暫用作品 */
-  ...["me","bio","paint","desk","cloth","bio","paint","desk"].map((cat,i)=>({
-    id:"w"+i, cat, icon:"",
-    title:{zh:"作品 "+(i+1), en:"Untitled "+(i+1)},
-    partners:[], photos:[], info:[], process:[], links:[]
-  })),
-];
+    partners:[],
+
+    photos:[
+      "sIMG_7527.jpeg",
+    ],
+    process:[
+      "IMG_7533 2.jpeg",
+      "IMG_7533 2 2.jpeg",
+       "IMG_7533 2 2 2.jpeg",
+    ],
+    info:[
+      ["作品尺寸","Size","35* 27 cm","35* 27 cm"],
+      ["使用媒材","Media","線、碎布","Thread and Fabric Scraps"],
+      ["創作年代","Date","03, 2026","03, 2026"],
+      ["設計理念","Concept",  
+       
+`  人的一生究竟有多長呢？我不禁看著鏡子中的自己問：我是誰？每塊布都代表一位重要的人，而每一段線又代表著一則或長或短的故事。
+
+使用毛線作為背景，呈現光影的照射，拼縫數片圓形碎步而成。越縫才越發現自己將永遠摸不著自我，以可接續創作的線頭表現十九歲叛逆的我。
+`,
+`How long is a person's life, really? Looking at my reflection in the mirror, I cannot help but ask myself: Who am I? Each piece of fabric represents someone important to me, while every strand of thread tells a story, whether long or short.
+
+Using yarn as the background, the work explores the interplay of light and shadow. Several circular pieces of fabric scraps are stitched together. The more I sew, the more I realize that I may never fully grasp who I am. The loose, unfinished ends of thread, ready to be continued, embody my rebellious nineteen-year-old self.
+`]
+    ],
+
+    links:[]
+  },
 
 /* ==================== 以下是網站功能 ==================== */
