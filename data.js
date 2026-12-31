@@ -466,6 +466,8 @@ By filling a sock with red beans and heating it appropriately, it can be used as
 
   info:[
     ["主辦單位","organizer","國立清華大學 藝術學院 學士班","NTHU IPTA"],
+    ["展覽地點","Exhibition Venue","國立清華大學南大校區 竹師藝術空間二館","Second Gallery, Zhushi Art Space, National Tsing Hua University (Nanda Campus)"],
+    ["展覽期間","Exhibition Dates","10,12- 10, 21/ 2026","10,12- 10, 21/ 2026"],
     ["作品尺寸","Size","30* 30、10* 10 cm","30* 30, 10* 10 cm"],
     ["使用媒材","Media","海藻酸鈉、蔬菜甘油、乳酸鈣、植物、碎布、線頭、咖啡渣、木棉花","Sodium alginate, vegetable glycerin, calcium lactate, plants, fabric scraps, yarn ends, coffee grounds, and kapok flowers."],
     ["創作年代","Date","05, 2026","05, 2026"],
