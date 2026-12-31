@@ -512,13 +512,15 @@ Through these experiments with bio-based textiles, I hope to cultivate a new kin
   ],
 
   photos:[
-    "作品照片1.jpeg",
-    "作品照片2.jpeg",
+    "ss主視覺-01 2.jpg",
+    "截圖 2025-06-22 下午9.16.01.png",
+     "IMG_9771.jpg",
+     "sIMG_1638.jpeg",
   ],
 
   process:[
-    "過程照片1.jpeg",
-    "過程照片2.jpeg",
+    "Screenshot 2026-12-31 at 4.44.05 PM.png",
+    "IMG_9948.jpg",
   ],
 
   info:[
