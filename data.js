@@ -595,5 +595,42 @@ The piece was made using laser-cutting technology, followed by additional handcr
     },
   ]
 },
+/* 作品三：睜大眼睛系列 重力掛勾 */
+
+{
+  id:"Big-Eyed-Guys",
+  cat:"paint",
+  icon:"sIMG_9781.jpeg",
+
+  title:{zh:"睜大眼睛系列 重力掛勾", en:"Big-Eyed Guys: Gravity Hooks"},
+
+  partners:[],
+
+  photos:[
+    "sIMG_9781.jpeg",
+    "sIMG_9795.jpeg",
+      "sIMG_9772.jpeg",
+      "sIMG_9783.jpeg",
+      "sIMG_9763.jpeg",
+  ],
+
+  process:[
+    "sIMG_9766.jpeg",
+    "sIMG_9802.jpeg",
+  ],
+
+  info:[
+    ["作品尺寸","Size","30* 10 cm、10* 10 cm","30* 10 cm, 10* 10 cm"],
+    ["使用媒材","Media","密集板、壓克力顏料、彈珠、木棍、3D 列印材料","Medium-density fiberboard (MDF), acrylic paint, marbles, wooden sticks, 3D-printed materials"],
+    ["創作年代","Date","06, 2026","06, 2026"],
+    ["作品數量","Quantity","2 件","2 pieces"],
+    ["設計理念","Concept",
+`此系列作品以「有趣的裝置」為題開始發想，而「改變藏在生活中的細節」是我對有趣簡單的定義。研究簡易地心引力手動結構，並以青蛙和色彩鮮明的暖色系毛毛蟲，製作兩件由彈珠及木棍來夾取物件的裝置。`,
+`This series began with the idea of creating playful and interactive installations. To me, simplicity and fun come from finding ways to transform the little details of everyday life.<br><br>
+By exploring simple, manually operated mechanisms powered by gravity, I created two functional objects featuring a frog and a brightly colored, warm-toned caterpillar. Using marbles and wooden sticks, both devices are designed to grip and hold objects, turning an ordinary everyday function into a playful experience.`]
+  ],
+
+  links:[]
+},
 
 ];
