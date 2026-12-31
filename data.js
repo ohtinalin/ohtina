@@ -519,7 +519,7 @@ Through these experiments with bio-based textiles, I hope to cultivate a new kin
   ],
 
   process:[
-    "Screenshot 2026-12-31 at 4.44.05 PM.png",
+    "IMG_9428.jpg",
     "IMG_9948.jpg",
     "IMG_6998.jpeg",
     "IMG_4800.jpeg",
