@@ -723,9 +723,15 @@ The color palette features vibrant and cheerful warm tones, complemented by gold
   cat:"desk",
   icon:"麥克筆練習_2.jpg",
 
-  title:{zh:"some-practice...", en:"Some Practice..."},
+  title:{zh:"Some Practice...", en:"Some Practice..."},
 
-  partners:[],
+  partners:[
+    {
+      zh:"",
+      en:"",
+      logo:""
+    }
+  ],
 
   photos:[
     "代針_公雞.jpg",
@@ -733,7 +739,7 @@ The color palette features vibrant and cheerful warm tones, complemented by gold
      "代針_相異物的融合.jpg",
      "代針_蜜蜂.jpg",
      "扁筆_scan20230113_160121_0014.jpg",
-         "麥克筆練習_2.jpg",
+      "麥克筆練習_2.jpg",
 
   ],
 
@@ -746,9 +752,6 @@ The color palette features vibrant and cheerful warm tones, complemented by gold
             "20240501-004.jpg",
                 "20240501-005.jpg",
                 "20240501-006.jpg",
-
-
-
   ],
 
   info:[
