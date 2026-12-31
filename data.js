@@ -568,13 +568,15 @@ The piece was made using laser-cutting technology, followed by additional handcr
   ],
 
   photos:[
-    "作品照片1.jpeg",
-    "作品照片2.jpeg",
+    "IMG_9911 2 2.jpg",
+    "IMG_9961 2.JPG",
+     "IMG_9959 2.JPG",
   ],
 
   process:[
-    "過程照片1.jpeg",
-    "過程照片2.jpeg",
+    "IMG_9721 2.JPG",
+    "IMG_9873 2.JPG",
+     "IMG_9899 2 2.JPG",
   ],
 
   info:[
