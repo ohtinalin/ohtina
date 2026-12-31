@@ -580,25 +580,18 @@ The piece was made using laser-cutting technology, followed by additional handcr
   ],
 
   info:[
-    ["類型","Type","00","00"],
-    ["作品尺寸","Size","00 cm","00 cm"],
-    ["使用媒材","Media","00","00"],
-    ["創作年代","Date","00, 2026","00, 2026"],
-    ["作品數量","Quantity","00 件","00 pieces"],
+    ["使用媒材","Media","油漆、色料","Paint, pigments"],
+    ["創作年代","Date","08, 2025","08, 2025"],
     ["設計理念","Concept",
-`第一段中文內容。<br><br>
-第二段中文內容。<br><br>
-第三段中文內容。`,
-`First paragraph in English.<br><br>
-Second paragraph in English.<br><br>
-Third paragraph in English.`]
+`為了改善外婆家陽台牆面斑駁，開始了此油漆行動。向外公學習油漆技術，用三天翻新數十年斑駁。`,
+`To improve the weathered walls of my grandmother's balcony, I decided to take on a painting project. I learned painting techniques from my grandfather and spent three days giving the balcony walls a fresh new look, transforming surfaces that had been worn and faded for decades.`]
   ],
 
   links:[
     {
-      zh:"中文連結名稱",
-      en:"English Link Name",
-      url:"https://example.com"
+      zh:"Instructables 創作過程網站",
+      en:"Instructables – Project Documentation",
+      url:"https://www.instructables.com/From-Bare-to-Beautiful-My-Balcony-Painting-Project/"
     },
   ]
 },
