@@ -632,6 +632,57 @@ By exploring simple, manually operated mechanisms powered by gravity, I created 
 
   links:[]
 },
+/* 作品四：巧遇自畫像 */
+
+{
+  id:"Reflect-Me",
+  cat:"paint",
+  icon:"IMG_5501.jpg",
+
+  title:{zh:"巧遇自畫像", en:"Reflect Me"},
+
+  partners:[],
+
+  photos:[
+    "IMG_5501.jpg",
+    "IMG_5495.jpg",
+        "IMG_5474.jpg",
+        "IMG_5471.jpg",
+        "IMG_5513.jpg",
+      "IMG_5520.jpg",
+  ],
+
+  process:[
+    "IMG_4233.jpg",
+    "IMG_4542.jpg",
+      "IMG_4845.jpg",
+      "IMG_5199.jpg",
+      "IMG_5344.jpg",
+  ],
+
+  info:[
+    ["類型","Type","00","00"],
+    ["作品尺寸","Size","00 cm","00 cm"],
+    ["使用媒材","Media","00","00"],
+    ["創作年代","Date","00, 2026","00, 2026"],
+    ["作品數量","Quantity","00 件","00 pieces"],
+    ["設計理念","Concept",
+`第一段中文內容。<br><br>
+第二段中文內容。<br><br>
+第三段中文內容。`,
+`First paragraph in English.<br><br>
+Second paragraph in English.<br><br>
+Third paragraph in English.`]
+  ],
+
+  links:[
+    {
+      zh:"中文連結名稱",
+      en:"English Link Name",
+      url:"https://example.com"
+    },
+  ]
+},
 /* 作品一：福壽吉祥 信封及賀卡設計 */
 
 {
@@ -645,7 +696,7 @@ By exploring simple, manually operated mechanisms powered by gravity, I created 
     {
       zh:"北科大/ 信封及賀卡設計",
       en:":NTUT/ Envelope & Greeting Card Design",
-      logo:"合作單位logo.png"
+      logo:"nthu logo.jpg"
     }
   ],
 
