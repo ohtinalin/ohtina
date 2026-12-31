@@ -524,28 +524,29 @@ Through these experiments with bio-based textiles, I hope to cultivate a new kin
   ],
 
   info:[
-    ["類型","Type","00","00"],
-    ["作品尺寸","Size","00 cm","00 cm"],
-    ["使用媒材","Media","00","00"],
-    ["創作年代","Date","00, 2026","00, 2026"],
-    ["作品數量","Quantity","00 件","00 pieces"],
+    ["主辦單位","organizer","Instructables","Instructables"],
+    ["使用媒材","Media","木材、壓克力顏料、毛線、鐵絲、密集板、壓克力顏料、線材、馬達、齒輪、竹筷子、電池","Wood, acrylic paint, yarn, wire, medium-density fiberboard (MDF), electrical wires, motor, gears, bamboo chopsticks, and batteries"],
+    ["創作年代","Date","01, 2025","01, 2025"],
     ["設計理念","Concept",
-`第一段中文內容。<br><br>
-第二段中文內容。<br><br>
-第三段中文內容。`,
-`First paragraph in English.<br><br>
-Second paragraph in English.<br><br>
-Third paragraph in English.`]
+`此作品為一隻藉由重量平衡，來上下飛動的大嘴鳥，塗上鮮豔的顏色和特大號的眼睛，讓牠看起來很笨、很好笑，希望每天看到的人都能開懷大笑！<br><br>
+藉由雷射切割工具製作，再加工，製作一個好笑的玩具，不只可以互動，還讓人每次看到都感覺回到了童年，開始歡笑。`,
+`FThis artwork features a toucan that moves up and down through a weight-balancing mechanism. Painted in bright colors and given oversized eyes, the bird looks clumsy and hilariously silly. I hope that everyone who sees it can enjoy a good laugh every day!<br><br>
+The piece was made using laser-cutting technology, followed by additional handcrafting and assembly to create a playful, humorous toy. Not only does it invite interaction, but it also brings back childhood memories, reminding people of the simple joy of playing and laughing.`]
   ],
 
-  links:[
-    {
-      zh:"中文連結名稱",
-      en:"English Link Name",
-      url:"https://example.com"
-    },
-  ]
-},
+     links:[
+      {
+        zh:`投稿 Instructables 網站_Make it Move Engineering Student Contest`,
+        en:`Instructables Competition page_Make it Move Engineering Student Contest`,
+        url:"https://www.instructables.com/Flying-Bird-1/"
+      },
+      {
+        zh:"機械自動化影片",
+        en:"Mechanical Automation Video",
+        url:"https://youtu.be/Y8Nv1-RGPLM"
+      }
+    ]
+  },
 
 
 ];
