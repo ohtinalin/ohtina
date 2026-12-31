@@ -471,11 +471,12 @@ By filling a sock with red beans and heating it appropriately, it can be used as
     ["創作年代","Date","05, 2026","05, 2026"],
     ["作品數量","Quantity","10 件","10 pieces"],
     ["設計理念","Concept",
-`我非常熱愛編織及拼布，而在只需手指一點就可以下單的現代，毛線、布料的取得相當容易。回頭看看不斷囤積材料的家，我開始意識到材料並非能無限量的供給，毛線取之於羊毛、布料提取自棉花，都是從大自然萃取而來的。<br><br>
-一場生物藝術實驗，因此而展開。從不再使用的咖啡渣、校園掉落的木棉花、到編織剪下的線頭、拼布時剪下的碎布邊，藉由一次又一次的實驗而創作出此系列作品。在實驗過程中，因生物媒材特性，有的發霉、破碎或者沾黏，看似失敗的生物面料，卻充分的展現了 「還活著」 的樣貌，縫製及自由型態乾燥的測試在持續進行中。希望藉由生物面料實驗，能養出有生命形態且不斷循環的布料。<br><br>`,
-`First paragraph in English.<br><br>
-Second paragraph in English.<br><br>
-Third paragraph in English.`]
+`  我非常熱愛編織及拼布，而在只需手指一點就可以下單的現代，毛線、布料的取得相當容易。回頭看看不斷囤積材料的家，我開始意識到材料並非能無限量的供給，毛線取之於羊毛、布料提取自棉花，都是從大自然萃取而來的。<br><br>
+  一場生物藝術實驗，因此而展開。從不再使用的咖啡渣、校園掉落的木棉花、到編織剪下的線頭、拼布時剪下的碎布邊，藉由一次又一次的實驗而創作出此系列作品。在實驗過程中，因生物媒材特性，有的發霉、破碎或者沾黏，看似失敗的生物面料，卻充分的展現了 「還活著」 的樣貌，縫製及自由型態乾燥的測試在持續進行中。希望藉由生物面料實驗，能養出有生命形態且不斷循環的布料。<br><br>`,
+`I have always had a deep passion for weaving and patchwork. In today's world, where materials can be ordered with just a tap of a finger, obtaining yarn and fabrics has become incredibly easy. However, looking back at the materials constantly accumulating in my home, I began to realize that these resources are not infinitely available. Yarn comes from wool, while fabric is made from cotton, both of which originate from nature.<br><br>
+This realization inspired a series of bio-art experiments. Using discarded coffee grounds, kapok flowers fallen on campus, leftover yarn ends from weaving, and fabric scraps trimmed during patchwork, I developed this series of works through repeated experimentation.<br><br>
+Throughout the process, the unique properties of biological materials led to unexpected results. Some materials developed mold, broke apart, or became sticky. What initially appeared to be failed experiments revealed the distinctive appearance of materials that are still alive. Experiments with sewing techniques and free-form drying methods are still ongoing.<br><br>
+Through these experiments with bio-based textiles, I hope to cultivate a new kind of fabric that possesses living forms and can continuously regenerate through natural cycles.`]
   ],
 
   links:[
