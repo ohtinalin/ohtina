@@ -721,7 +721,7 @@ The color palette features vibrant and cheerful warm tones, complemented by gold
 {
   id:"some-practice",
   cat:"desk",
-  icon:"麥克筆練習_2.jpg",
+  icon:"代針_公雞.jpg",
 
   title:{zh:"Some Practice...", en:"Some Practice..."},
 
