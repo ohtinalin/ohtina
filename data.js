@@ -423,6 +423,69 @@ By filling a sock with red beans and heating it appropriately, it can be used as
     },
   ]
 },
+/* 作品一：活生生的布 */
+
+{
+  id:"living-texture",
+  cat:"bio",
+  icon:"sIMG_9754.jpeg",
+
+  title:{zh:"活生生的布", en:"Living Biotextile"},
+
+  partners:[
+      {
+        zh:"2026春之清華第七屆 科技藝術校園展覽《悄悄醒》/ 評審特別獎",
+        en:"Special Jury Award",
+        logo:"ipta logo.png"
+      },
+      {
+        zh:"",
+        en:"",
+        logo:"活生生的布_ 複審獎狀.jpeg"
+      }
+    ],
+
+  photos:[
+    "c-0683.jpg",
+    "c-0657.jpg",
+     "all.png",
+     "sIMG_8603.jpeg",
+     "sIMG_9677.jpeg",
+    "sIMG_8878.jpeg",
+        "sIMG_9706.jpeg",
+
+  ],
+
+  process:[
+    "c-0634.jpg",
+    "c-0666.jpg",
+     "c-1207.jpg",
+     "sIMG_8592.jpeg",
+     "sIMG_8482.jpeg",
+  ],
+
+  info:[
+    ["主辦單位","organizer","國立清華大學 藝術學院 學士班","NTHU IPTA"],
+    ["作品尺寸","Size","30* 30、10* 10 cm","30* 30, 10* 10 cm"],
+    ["使用媒材","Media","海藻酸鈉、蔬菜甘油、乳酸鈣、植物、碎布、線頭、咖啡渣、木棉花","Sodium alginate, vegetable glycerin, calcium lactate, plants, fabric scraps, yarn ends, coffee grounds, and kapok flowers."],
+    ["創作年代","Date","05, 2026","05, 2026"],
+    ["作品數量","Quantity","10 件","10 pieces"],
+    ["設計理念","Concept",
+`我非常熱愛編織及拼布，而在只需手指一點就可以下單的現代，毛線、布料的取得相當容易。回頭看看不斷囤積材料的家，我開始意識到材料並非能無限量的供給，毛線取之於羊毛、布料提取自棉花，都是從大自然萃取而來的。<br><br>
+一場生物藝術實驗，因此而展開。從不再使用的咖啡渣、校園掉落的木棉花、到編織剪下的線頭、拼布時剪下的碎布邊，藉由一次又一次的實驗而創作出此系列作品。在實驗過程中，因生物媒材特性，有的發霉、破碎或者沾黏，看似失敗的生物面料，卻充分的展現了 「還活著」 的樣貌，縫製及自由型態乾燥的測試在持續進行中。希望藉由生物面料實驗，能養出有生命形態且不斷循環的布料。<br><br>`,
+`First paragraph in English.<br><br>
+Second paragraph in English.<br><br>
+Third paragraph in English.`]
+  ],
+
+  links:[
+    {
+      zh:"中文連結名稱",
+      en:"English Link Name",
+      url:"https://example.com"
+    },
+  ]
+},
 
 
 ];
