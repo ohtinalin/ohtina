@@ -479,14 +479,19 @@ Throughout the process, the unique properties of biological materials led to une
 Through these experiments with bio-based textiles, I hope to cultivate a new kind of fabric that possesses living forms and can continuously regenerate through natural cycles.`]
   ],
 
-  links:[
-    {
-      zh:"中文連結名稱",
-      en:"English Link Name",
-      url:"https://example.com"
-    },
-  ]
-},
+ links:[
+      {
+        zh:`作品製作影片`,
+        en:`Artwork Creation Process Video`,
+        url:"https://youtu.be/GjldMG_CiIA?si=95dgaWvi79OQiimT"
+      },
+      {
+        zh:"作品展覽影片",
+        en:"Artwork Exhibition Video",
+        url:"https://youtu.be/P2HcdlWxbuE?si=2aKGawTdNgbNdZJf"
+      }
+    ]
+  },
 
 
 ];
