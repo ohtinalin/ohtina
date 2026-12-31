@@ -716,4 +716,48 @@ The color palette features vibrant and cheerful warm tones, complemented by gold
   links:[]
 },
 
+  /* 作品二：練習 */
+
+{
+  id:"some-practice",
+  cat:"desk",
+  icon:"麥克筆練習_2.jpg",
+
+  title:{zh:"some-practice...", en:"Some Practice..."},
+
+  partners:[],
+
+  photos:[
+    "代針_公雞.jpg",
+    "代針_寄居蟹.jpg",
+     "代針_相異物的融合.jpg",
+     "代針_蜜蜂.jpg",
+     "扁筆_scan20230113_160121_0014.jpg",
+         "麥克筆練習_2.jpg",
+
+  ],
+
+  process:[
+    "智慧城市.jpg",
+    "珍惜水愛護水.jpg",
+        "麥克筆練習_80.jpg",
+        "麥克筆練習_86.jpg",
+            "麥克筆練習_2024.01.02.jpg",
+            "20240501-004.jpg",
+                "20240501-005.jpg",
+                "20240501-006.jpg",
+
+
+
+  ],
+
+  info:[
+    ["使用媒材","Media","代針筆、廣告顏料、麥克筆、牛奶筆","Technical pens, poster paint, markers, and opaque white ink pens"],
+    ["創作年代","Date","2024","2024"],
+    ["作品數量","Quantity","13 件","13 pieces"],
+  ],
+
+  links:[]
+},
+
 ];
