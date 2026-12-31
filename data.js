@@ -678,50 +678,42 @@ This seating piece combines five different types of wood, symbolizing the contin
 {
   id:"newwork",
   cat:"desk",
-  icon:"IMG_5501.jpg",
+  icon:"s左上.jpg",
 
   title:{zh:"福壽吉祥", en:"WOW! Happiness"},
 
   partners:[
     {
-      zh:"北科大/ 信封及賀卡設計",
-      en:":NTUT/ Envelope & Greeting Card Design",
+      zh:"北科大 2026 教師生日卡主視覺設計",
+      en:"Key Visual Design for NTUT 2026 Teachers' Birthday Cards",
       logo:"nthu logo.jpg"
     }
   ],
 
   photos:[
-    "IMG_5501.jpg",
-    "作品照片2.jpeg",
+    "s左上.jpg",
+    "s左下.jpg",
+    "s70IMG_1952.jpg",
   ],
 
   process:[
-    "過程照片1.jpeg",
-    "過程照片2.jpeg",
+    "IMG_1951.JPG",
+    "new11.10,2025說明-05.jpg",
   ],
 
   info:[
-    ["類型","Type","00","00"],
-    ["作品尺寸","Size","00 cm","00 cm"],
-    ["使用媒材","Media","00","00"],
-    ["創作年代","Date","00, 2026","00, 2026"],
-    ["作品數量","Quantity","00 件","00 pieces"],
+    ["作品尺寸","Size","信封 20* 14 cm/ 賀卡 12.5* 15 cm/ 19*13 cm","Envelope: 20 × 14 cm/ Greeting Cards: 12.5 × 15 cm / 19 × 13 cm"],
+    ["使用媒材","Media","電腦繪圖 Illustrator、Photoshop","Digital illustration and graphic design using Adobe Illustrator and Photoshop"],
+    ["創作年代","Date","11, 2025","11, 2025"],
+    ["作品數量","Quantity","2,500 件","2,500 pieces"],
     ["設計理念","Concept",
-`第一段中文內容。<br><br>
-第二段中文內容。<br><br>
-第三段中文內容。`,
-`First paragraph in English.<br><br>
-Second paragraph in English.<br><br>
-Third paragraph in English.`]
+`信封以歡樂、百花盛開為意象發想，使用充滿活力的字體與圖樣編排。設計了小驚喜，在背面開啟時可看到「生日快樂」字樣。使用洋紅色美術紙進行燙金加工。賀卡以「福」、「壽」為主題發想，正面圖樣有松、桂、壽桃等象徵長壽之意象。並使用壓凸加工，讓背面「 Happy Birthday」後有凸起效果。色彩部分使用鮮艷歡樂的暖色系，並在文字用燙金處理，希望觀者能感受到溫暖與喜氣的氣氛。`,
+`The envelope design draws inspiration from joyful celebrations and blooming flowers, featuring lively typography and decorative patterns. A little surprise is hidden on the back: when the envelope is opened, the words "Happy Birthday" are revealed. The envelope is printed on magenta art paper and finished with gold foil stamping.<br><br>
+The greeting cards revolve around the themes of "Fortune" and "Longevity." The front illustrations feature symbolic elements such as pine trees, osmanthus flowers, and longevity peaches, all representing long life and good fortune. Embossing is used to create a raised effect behind the "Happy Birthday" text on the back.<br><br>
+The color palette features vibrant and cheerful warm tones, complemented by gold foil lettering. Through these details, the design aims to convey a warm, festive atmosphere filled with joy and blessings.`]
   ],
 
-  links:[
-    {
-      zh:"中文連結名稱",
-      en:"English Link Name",
-      url:"https://example.com"
-    },
-  ]
+  links:[]
 },
 
 ];
