@@ -494,6 +494,56 @@ Through these experiments with bio-based textiles, I hope to cultivate a new kin
       }
     ]
   },
+/* 作品一：Flying Bird */
+
+{
+  id:"flying-bird",
+  cat:"paint",
+  icon:"ss主視覺-01 2.jpg",
+
+  title:{zh:"Flying Bird", en:"Flying Bird"},
+
+  partners:[
+    {
+      zh:"Make it Move_ Engineering Student Contest/ Runner Up",
+      en:"Make it Move_ Engineering Student Contest/ Runner Up",
+      logo:"instructables-logo.png"
+    }
+  ],
+
+  photos:[
+    "作品照片1.jpeg",
+    "作品照片2.jpeg",
+  ],
+
+  process:[
+    "過程照片1.jpeg",
+    "過程照片2.jpeg",
+  ],
+
+  info:[
+    ["類型","Type","00","00"],
+    ["作品尺寸","Size","00 cm","00 cm"],
+    ["使用媒材","Media","00","00"],
+    ["創作年代","Date","00, 2026","00, 2026"],
+    ["作品數量","Quantity","00 件","00 pieces"],
+    ["設計理念","Concept",
+`第一段中文內容。<br><br>
+第二段中文內容。<br><br>
+第三段中文內容。`,
+`First paragraph in English.<br><br>
+Second paragraph in English.<br><br>
+Third paragraph in English.`]
+  ],
+
+  links:[
+    {
+      zh:"中文連結名稱",
+      en:"English Link Name",
+      url:"https://example.com"
+    },
+  ]
+},
 
 
 ];
