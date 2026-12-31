@@ -550,5 +550,55 @@ The piece was made using laser-cutting technology, followed by additional handcr
     ]
   },
 
+/* 作品二：From Bare to Beautiful */
+
+{
+  id:"From-Bare-to-Beautiful",
+  cat:"paint",
+  icon:"IMG_9911 2 2.jpg",
+
+  title:{zh:"From Bare to Beautiful: My Balcony Painting Project", en:"From Bare to Beautiful: My Balcony Painting Project"},
+
+  partners:[
+    {
+      zh:"Instructables/ Home Repairs Contest",
+      en:"Instructables/ Home Repairs Contest",
+      logo:"instructables-logo.png"
+    }
+  ],
+
+  photos:[
+    "作品照片1.jpeg",
+    "作品照片2.jpeg",
+  ],
+
+  process:[
+    "過程照片1.jpeg",
+    "過程照片2.jpeg",
+  ],
+
+  info:[
+    ["類型","Type","00","00"],
+    ["作品尺寸","Size","00 cm","00 cm"],
+    ["使用媒材","Media","00","00"],
+    ["創作年代","Date","00, 2026","00, 2026"],
+    ["作品數量","Quantity","00 件","00 pieces"],
+    ["設計理念","Concept",
+`第一段中文內容。<br><br>
+第二段中文內容。<br><br>
+第三段中文內容。`,
+`First paragraph in English.<br><br>
+Second paragraph in English.<br><br>
+Third paragraph in English.`]
+  ],
+
+  links:[
+    {
+      zh:"中文連結名稱",
+      en:"English Link Name",
+      url:"https://example.com"
+    },
+  ]
+},
 
 ];
