@@ -661,28 +661,18 @@ By exploring simple, manually operated mechanisms powered by gravity, I created 
   ],
 
   info:[
-    ["類型","Type","00","00"],
-    ["作品尺寸","Size","00 cm","00 cm"],
-    ["使用媒材","Media","00","00"],
-    ["創作年代","Date","00, 2026","00, 2026"],
-    ["作品數量","Quantity","00 件","00 pieces"],
+    ["作品尺寸","Size","52* 52* 70 cm","52* 52* 70 cm"],
+    ["使用媒材","Media","松木、胡桃木、櫻桃木、山毛櫸、柚木、牛仔布、布條線","Pine, walnut, cherry, beech, teak, recycled denim, and fabric-strip yarn"],
+    ["創作年代","Date","2026","2026"],
     ["設計理念","Concept",
-`第一段中文內容。<br><br>
-第二段中文內容。<br><br>
-第三段中文內容。`,
-`First paragraph in English.<br><br>
-Second paragraph in English.<br><br>
-Third paragraph in English.`]
+`身體有無數個感知系統，什麼樣的空間、燈光、椅子、主題是讓人感到舒服與自在的呢？也許盤起腿；也許翹著腳……如果有一把能夠或躺或臥、在被擁抱中自由變換姿勢的椅子，應該會讓人感到放鬆，在被科技包圍之後重新回到自己。此件坐具以五種不同的木材搭配而成，表現在尋找自我的過程中不斷嘗試，將故事層層堆疊累積而成。並以回收牛仔褲與布條線製成椅墊，保有探索中的空隙與彈性。`,
+`The human body has countless sensory systems, but what kind of space, lighting, chair, or atmosphere makes us feel truly comfortable and at ease? Perhaps sitting cross-legged, perhaps stretching out our legs... What if there were a chair that allowed us to sit, recline, or lie down in different positions, embracing us while giving us the freedom to move? It might help us relax and reconnect with ourselves after being surrounded by technology.<br><br>
+This seating piece combines five different types of wood, symbolizing the continuous exploration and experimentation involved in the journey of self-discovery, with each layer representing stories and experiences accumulated over time. The seat cushion is made from recycled denim and fabric-strip yarn, preserving a sense of openness and flexibility that reflects the ongoing process of exploration.`]
   ],
 
-  links:[
-    {
-      zh:"中文連結名稱",
-      en:"English Link Name",
-      url:"https://example.com"
-    },
-  ]
+  links:[]
 },
+  
 /* 作品一：福壽吉祥 信封及賀卡設計 */
 
 {
